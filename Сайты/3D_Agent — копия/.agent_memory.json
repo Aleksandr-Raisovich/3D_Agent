@@ -1,0 +1,16 @@
+{
+  "version": "1.0.0",
+  "lastUpdated": "2026-04-19",
+  "projects": {
+    "example-particle-cloud": {
+      "description": "Interactive particle cloud with cursor attraction",
+      "particleCount": 5000,
+      "features": ["cursor-attraction", "custom-shaders", "gsap-entry-animation"],
+      "tech": ["three", "gsap", "glsl"]
+    }
+  },
+  "context": {
+    "currentTask": null,
+    "activeProject": null
+  }
+}
